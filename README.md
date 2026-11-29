@@ -15,3 +15,4 @@ Desarrollo de los 6 Talleres de Algoritmos:
 04. [Taller 4](https://github.com/Jair110A/Algoritmos/tree/main/Taller%204)
 05. [Taller 5](https://github.com/Jair110A/Algoritmos/tree/main/Taller%205)
 06. [Taller 6](https://github.com/Jair110A/Algoritmos/tree/main/Taller%206)
+07. [Taller 7](https://github.com/Jair110A/Algoritmos/tree/main/Taller%207)
